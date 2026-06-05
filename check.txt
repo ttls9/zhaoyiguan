@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>快速自查｜昭意</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}
+body{background:#f8f6f2;color:#333}
+header{background:#5c4b3e;color:#fff;padding:15px;text-align:center}
+.nav{display:flex;justify-content:center;gap:20px;padding:12px;background:#eee;flex-wrap:wrap}
+.nav a{color:#5c4b3e;text-decoration:none;font-size:15px}
+.container{max-width:750px;margin:0 auto;padding:15px}
+.card{background:#fff;border-radius:8px;padding:16px;margin-bottom:14px}
+.btn{background:#6d5b4c;color:#fff;padding:9px 20px;border:0;border-radius:6px;margin-top:10px}
+#res{margin-top:15px;padding:12px;border:1px solid #ddd;min-height:80px}
+.adsbox{background:#f1efe9;padding:12px;border:1px dashed #ccc;margin:18px 0;text-align:center;font-size:13px;color:#777}
+.footer{margin-top:40px;padding:20px;font-size:12px;color:#666;border-top:1px solid #eee}
+</style>
+</head>
+<body>
+<header><h1>现象快速自查工具</h1></header>
+<div class="nav">
+<a href=" ">首页</a >
+<a href="list.html">征兆分类库</a >
+<a href="check.html">快速自查</a >
+<a href="about.html">关于本站</a >
+</div>
+<div class="container">
+<div class="card">
+<p>勾选你遇到的现象：</p >
+<label><input type="checkbox" id="c1">眼皮频繁跳动</label><br>
+<label><input type="checkbox" id="c2">频繁多梦难安</label><br>
+<label><input type="checkbox" id="c3">出门反复丢落小件物品</label><br>
+<button class="btn" onclick="getResult()">生成参考建议</button>
+<div id="res"></div>
+</div>
+<div class="adsbox">【会员变现：高级全量资料库解锁入口｜年卡59元】</div>
+</div>
+<div class="footer">
+免责声明：内容仅民俗娱乐参考，不作为吉凶判定依据
+</div>
+<script>
+function getResult(){
+let txt="";
+if(document.getElementById("c1").checked)txt+="眼皮跳动：优先注意休息、减少熬夜；\n";
+if(document.getElementById("c2").checked)txt+="多梦：睡前少思虑，坚持规律作息；\n";
+if(document.getElementById("c3").checked)txt+="频繁丢物：养成物品定点收纳习惯；\n";
+document.getElementById("res").innerText=txt||"请至少勾选一项现象";
+}
+</script>
+</body>
+</html>
