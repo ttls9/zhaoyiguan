@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>征兆分类库｜昭意</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}
+body{background:#f8f6f2;color:#333}
+header{background:#5c4b3e;color:#fff;padding:15px;text-align:center}
+.nav{display:flex;justify-content:center;gap:20px;padding:12px;background:#eee;flex-wrap:wrap}
+.nav a{color:#5c4b3e;text-decoration:none;font-size:15px}
+.container{max-width:750px;margin:0 auto;padding:15px}
+.card{background:#fff;border-radius:8px;padding:16px;margin-bottom:14px;box-shadow:0 1px 5px #ddd}
+.titleline{font-size:17px;font-weight:bold;margin:12px 0;color:#5c4b3e}
+.adsbox{background:#f1efe9;padding:12px;border:1px dashed #ccc;margin:18px 0;text-align:center;font-size:13px;color:#777}
+.footer{margin-top:40px;padding:20px;font-size:12px;color:#666;line-height:1.7;border-top:1px solid #eee}
+</style>
+</head>
+<body>
+<header><h1>征兆分类资料库</h1></header>
+<div class="nav">
+<a href=" ">首页</a >
+<a href="list.html">征兆分类库</a >
+<a href="check.html">快速自查</a >
+<a href="about.html">关于本站</a >
+</div>
+<div class="container">
+<div class="adsbox">【分销好物位：古籍/中式文创链接挂载处】</div>
+<div id="env" class="card">
+<div class="titleline">一、环境异象</div>
+<p>【现象】居家门窗无故轻响</p >
+<p>民俗参考：古时民俗视为环境气流变化的常见现象</p >
+<p>▶即刻行动：检查门窗合页、密封条，排查松动</p >
+<p>▶短期建议：居家定期检修家具，保持室内通风</p >
+<p>▶避坑提醒：不必恐慌，勿轻信各类破财灾厄说辞</p >
+</div>
+<div id="body" class="card">
+<div class="titleline">二、身体体感</div>
+<p>【现象】右眼白天间断跳动</p >
+<p>民俗参考：民间传统起居民俗记载，多和疲劳相关</p >
+<p>▶即刻行动：闭目休息15分钟，减少用眼</p >
+<p>▶短期建议：连续3天早睡，少熬夜、少吃辛辣</p >
+<p>▶避坑提醒：不用花钱化解，持续不适优先就医检查</p >
+</div>
+<div id="dream" class="card">
+<div class="titleline">三、梦境民俗</div>
+<p>【现象】反复梦见赶路却走不动</p >
+<p>民俗参考：传统民俗归纳多和精神压力、睡眠质量有关</p >
+<p>▶即刻行动：睡前半小时放下手机，温水泡脚</p >
+<p>▶短期建议：梳理近期烦心事，适当户外运动</p >
+</div>
+<div id="daily" class="card">
+<div class="titleline">四、日常小事</div>
+<p>【现象】餐具无意滑落落地未碎裂</p >
+<p>民俗参考：民间日常习俗趣味参考</p >
+<p>▶即刻行动：收拾杂物，规整厨房收纳</p >
+<p>▶短期建议：规整居家杂物，减少磕碰隐患</p >
+</div>
+<div id="travel" class="card">
+<div class="titleline">五、出行预兆</div>
+<p>【现象】临出门反复找钥匙</p >
+<p>民俗参考：传统出行小民俗，多是心神浮躁导致</p >
+<p>▶即刻行动：放缓节奏，整理随身物品再出发</p >
+<p>▶短期建议：固定钥匙收纳点位，养成归位习惯</p >
+</div>
+<div id="people" class="card">
+<div class="titleline">六、人际异动</div>
+<p>【现象】许久不联系老友突然发来消息</p >
+<p>民俗参考：民俗人际参考条目</p >
+<p>▶即刻行动：礼貌回复，按需沟通</p >
+<p>▶短期建议：梳理人脉，适度维系亲友关系</p >
+</div>
+</div>
+<div class="footer">
+免责声明：本站所有内容仅为中华传统民俗文化娱乐参考，无科学预测效力，不构成决策、避险、转运依据，请勿盲目迷信。
+</div>
+</body>
+</html>
